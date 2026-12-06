@@ -4,7 +4,7 @@
 
 ### Created:
 
-**[fscss preprocessor](https://github.com/Figsh/xfscss)**
+**[fscss compiler for Node.js/JavaScript](https://github.com/Figsh/xfscss)**
 
 **[CSS data viz (st-core)](https://github.com/fscss-ttr/st-core.fscss)**  
 
