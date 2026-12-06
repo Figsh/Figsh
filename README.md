@@ -6,11 +6,13 @@
 
 **[fscss preprocessor](https://github.com/Figsh/xfscss)**
 
-**[Dev Open-Test](https://testers.devtem.org)** 
-
 **[CSS data viz (st-core)](https://github.com/fscss-ttr/st-core.fscss)**  
 
-**[FSCSS libraries](https://github.com/fscss-ttr)**
+**18+ FSCSS module libraries at [FSCSS libraries](https://github.com/fscss-ttr)**
+
+**[FSCSS Vscode Extension](https://github.com/Figsh/fscss-vscode-extension)**
+
+**[FSCSS Acode plugin](https://github.com/Figsh/fscss-acode-plugin)**
 
 **[devtemdesign](https://github.com/devtem-dev/devtemDesign)**
 
@@ -18,11 +20,14 @@
 
 **[D-invites](https://invites.devtem.org)** 
 
+**[Dev Open-Test](https://testers.devtem.org)** 
+
 - https://figsh.devtem.org
  
 - figsh.official@devtem.org
 
 ___
+
 **Ecosystem:**
 https://github.com/fscss-ttr
 https://github.com/devtem-dev
